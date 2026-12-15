@@ -60,7 +60,7 @@ interface Goal0/2
       <div><p class="kicker">Selección</p><h2 class="mt-2 text-2xl font-bold">Proyectos destacados</h2></div>
       <a href="/proyectos/" class="text-sm text-muted hover:text-accent">Todos →</a>
     </div>
-    <div class="grid gap-4 md:grid-cols-3">{featured.map((p) => <ProjectCard p={p} />)}</div>
+    <div class:list={['grid gap-4', featured.length >= 3 ? 'md:grid-cols-3' : featured.length === 2 ? 'md:grid-cols-2' : 'max-w-2xl']}>{featured.map((p) => <ProjectCard p={p} />)}</div>
   </section>}
 
   <section class="container-x grid gap-4 pb-24 md:grid-cols-2">
