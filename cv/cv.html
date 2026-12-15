@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- Fuente del CV en PDF. Para regenerarlo (desde la raíz del repo):
+     google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=public/cv/CV-Daniel-Perez.pdf "file://$PWD/cv/cv.html"
+     o ábrelo en el navegador y Ctrl+P > Guardar como PDF (márgenes: ninguno). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV Daniel Pérez</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, "Liberation Sans", Helvetica, sans-serif; color: #000; font-size: 9.2pt; line-height: 1.3; }
+  .page { width: 210mm; padding: 12mm 16mm 10mm; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; }
+  h1 { font-size: 19pt; font-weight: bold; margin-bottom: 3px; }
+  header p { font-size: 9.6pt; }
+  header img { width: 26mm; height: 26mm; object-fit: cover; object-position: top; }
+  h2 { font-size: 10.5pt; font-weight: bold; border-bottom: 1.3px solid #000; padding-bottom: 2px; margin: 10px 0 5px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; }
+  .row b { font-size: 9.6pt; }
+  .sub { font-style: italic; }
+  .item { margin-bottom: 6px; break-inside: avoid; }
+  ul { margin: 4px 0 0 18px; }
+  li { margin-bottom: 1px; }
+  a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <h1>Daniel Pérez</h1>
+      <p>Técnico en Sistemas Microinformáticos y Redes · Certificado Cisco CCNA</p>
+      <p>Paterna (Valencia) | danielmi.perez@gmail.com | dnxploit.github.io</p>
+      <p>linkedin.com/in/danperfer | Carnet de conducir B</p>
+    </div>
+    <img src="foto.jpg" alt="">
+  </header>
+
+  <h2>PERFIL</h2>
+  <p>Técnico en Sistemas Microinformáticos y Redes con certificación Cisco CCNA. Experiencia en soporte técnico, montaje y mantenimiento de equipos, y en la infraestructura de red de un hospital (firewall, NAS y SAI). Resuelvo incidencias con método, sigo procedimientos y explico las cosas con claridad al usuario. Busco un puesto estable como técnico de sistemas y redes.</p>
+
+  <h2>FORMACIÓN</h2>
+  <div class="item">
+    <div class="row"><b>Técnico en Sistemas Microinformáticos y Redes</b><span>2025 – 2027</span></div>
+    <p class="sub">CIPFP Mislata · Valencia</p>
+  </div>
+  <div class="item">
+    <div class="row"><b>FP Básica en Informática de Oficina</b><span>2023 – 2025</span></div>
+    <p class="sub">IES Juan de Garay · Valencia · Nota media: 9,20</p>
+  </div>
+
+  <h2>CERTIFICACIONES</h2>
+  <div class="row"><b>Cisco CCNA (200-301)</b><span>oct. 2026</span></div>
+
+  <h2>EXPERIENCIA</h2>
+  <div class="item">
+    <div class="row"><b>Técnico de sistemas en prácticas · Departamento de informática</b><span>may. 2026 – jun. 2026</span></div>
+    <p class="sub">Hospital Universitario Doctor Peset · Valencia</p>
+    <ul>
+      <li>Apoyo al técnico de redes en la infraestructura del hospital: firewall, NAS, SAI y control de acceso físico.</li>
+      <li>Control de versiones con Git.</li>
+      <li>Trabajo según protocolos y procedimientos en un entorno crítico.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>Técnico de soporte y atención al cliente</b><span>mar. 2025 – nov. 2025</span></div>
+    <p class="sub">Gaming House Valencia S.L. · Valencia</p>
+    <ul>
+      <li>Montaje y preparación de todos los PCs para los eventos del local.</li>
+      <li>Formateo y puesta a punto mensual de todos los equipos.</li>
+      <li>Diagnóstico y resolución de incidencias técnicas de los clientes.</li>
+      <li>Atención al cliente en tienda y por teléfono: consultas, dudas y reclamaciones.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="row"><b>Otra experiencia</b><span>2025</span></div>
+    <p>Repartidor en Just Eat (dic. 2025) y operario de producción en una fábrica de cortinas (jun. – ago. 2025): trato con clientes, resolución de incidencias y cumplimiento de objetivos.</p>
+  </div>
+
+  <h2>PROYECTOS</h2>
+  <div class="item">
+    <div class="row"><b>Subnet Academy · subnetacademy.com</b><span>2026 – actualidad</span></div>
+    <p>Academia online gratuita para aprender redes, diseñada y programada por mí: 75 lecciones alineadas con el temario del CCNA 200-301 y 28 laboratorios en el navegador con una consola Cisco IOS simulada.</p>
+  </div>
+
+  <h2>CONOCIMIENTOS TÉCNICOS</h2>
+  <ul>
+    <li>Redes: direccionamiento y subnetting IPv4/IPv6, VLAN, STP, OSPF, ACL, NAT y DHCP en Cisco IOS; cableado RJ45 y Wi-Fi.</li>
+    <li>Windows Server y Active Directory: usuarios y grupos, GPOs, dominios y subdominios, controladores de dominio adicionales.</li>
+    <li>Instalación y configuración de sistemas operativos Windows y Linux.</li>
+    <li>Montaje, mantenimiento y reparación de equipos informáticos.</li>
+    <li>Git y ofimática (Word, Excel y PowerPoint).</li>
+  </ul>
+
+  <h2>COMPETENCIAS</h2>
+  <ul>
+    <li>Atención al usuario y trato amable.</li>
+    <li>Organización, seguimiento de procedimientos y comunicación clara de incidencias.</li>
+    <li>Trabajo en equipo, puntualidad y capacidad de aprendizaje rápido.</li>
+  </ul>
+
+  <h2>IDIOMAS</h2>
+  <p>Español: nativo · Inglés: nivel B1 (sin certificar)</p>
+</div>
+</body>
+</html>

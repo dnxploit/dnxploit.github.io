@@ -17,7 +17,7 @@ Portfolio personal de Daniel Pérez, construido con [Astro](https://astro.build)
 
 Casi todo sale de **`src/data/profile.ts`**: datos personales, bio, DAFO, competencias, formación, idiomas y proyectos. Las líneas con `TODO` son las que faltan por completar.
 
-- **CV en PDF:** sustituye `public/cv/CV-Daniel-Perez.pdf` por la versión nueva (mismo nombre).
+- **CV en PDF:** ver la sección "CV en PDF" más abajo.
 - **Foto:** copia la imagen a `public/img/` y pon su ruta en `profile.photo`.
 - **Formulario:** crea un formulario gratis en formspree.io y pega su ID en `profile.formspreeId`.
 - **Nuevo caso de estudio:** añade un `.md` en `src/content/casos/` (mismo frontmatter que el existente).
@@ -34,3 +34,11 @@ npm run build    # genera dist/
 
 Cada push a `main` publica la web con GitHub Actions (`.github/workflows/deploy.yml`).
 En **Settings → Pages**, la fuente debe ser **GitHub Actions**.
+
+## CV en PDF
+
+La fuente es `cv/cv.html` (no se publica en la web). Tras editarla, regenera el PDF:
+
+```bash
+google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=public/cv/CV-Daniel-Perez.pdf "file://$PWD/cv/cv.html"
+```

@@ -18,16 +18,16 @@ export const profile = {
 
 export const bio = {
   short:
-    'Técnico en Sistemas Microinformáticos y Redes (2º curso, CIPFP Mislata) con la CCNA 200-301 aprobada y experiencia en soporte técnico y atención al cliente. Al terminar el ciclo busco un empleo estable como técnico de sistemas y redes.',
+    'Técnico en Sistemas Microinformáticos y Redes con certificación Cisco CCNA y experiencia en soporte técnico y en la infraestructura de red de un hospital. Busco un empleo estable como técnico de sistemas y redes.',
   story: [
     'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me llevó a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
     'En el ciclo descubrí que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. Quise llevarlo más allá del temario y en octubre de 2026 aprobé la certificación CCNA 200-301 de Cisco.',
     'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset trabajé junto al técnico de redes en el firewall, el NAS, los SAI y el control de acceso. Ahí aprendí a trabajar con protocolos en un entorno donde los fallos importan.',
-    'Al terminar el ciclo quiero incorporarme como técnico de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
+    'Ahora quiero incorporarme como técnico de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
   ],
   looking: [
     'Puesto estable como técnico de sistemas, redes o soporte IT.',
-    'Incorporación al terminar el ciclo de SMR.',
+    'Equipo donde crecer a largo plazo y seguir formándome.',
     'Valencia y alrededores, o remoto.',
   ],
 };
@@ -45,7 +45,7 @@ export const dafo = {
     'Tecnologías que cambian rápido y exigen formación continua.',
   ],
   fortalezas: [
-    'CCNA 200-301 aprobada siendo estudiante de grado medio.',
+    'Certificación Cisco CCNA 200-301.',
     'Experiencia real en soporte técnico y atención al cliente.',
     'Prácticas en la infraestructura de red de un hospital.',
     'Organización, seguimiento de procedimientos y aprendizaje rápido.',
@@ -99,7 +99,7 @@ export const education = [
     title: 'CFGM Sistemas Microinformáticos y Redes (SMR)',
     place: 'CIPFP Mislata, Valencia',
     period: '2025 – 2027',
-    detail: 'Actualmente en 2º curso.',
+    detail: '',
   },
   {
     title: 'FP Básica en Informática de Oficina',
