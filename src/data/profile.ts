@@ -145,7 +145,7 @@ export const projects: {
     kind: 'personal',
     date: '2026 – hoy',
     summary:
-      'Mi proyecto principal: una academia online en español para aprender redes desde cero. El curso gratuito "Redes desde cero" tiene 75 lecciones, alineadas con el temario del CCNA 200-301, y 28 laboratorios que se hacen en el navegador con una consola Cisco IOS simulada. También tiene examen final y certificado de finalización. El proyecto y su enfoque son míos; la programación la he hecho con IA (Claude Code).',
+      'Mi proyecto principal: una academia online en español para aprender redes desde cero. El curso gratuito "Redes desde cero" tiene 75 lecciones, alineadas con el temario del CCNA 200-301, y 28 laboratorios que se hacen en el navegador con una consola Cisco IOS simulada. También tiene examen final y certificado de finalización. He diseñado el proyecto y el contenido, y lo he desarrollado con ayuda de IA.',
     tags: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind', 'Redes'],
     href: 'https://subnetacademy.com',
     featured: true,
