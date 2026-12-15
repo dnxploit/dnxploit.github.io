@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import SectionTitle from '../components/SectionTitle.astro';
-import { bio, dafo, roadmap } from '../data/profile';
+import { bio, dafo } from '../data/profile';
 
 const quads = [
   { key: 'fortalezas', label: 'Fortalezas', letter: 'F', tone: 'text-ok border-ok/40', origin: 'Interno · a favor' },
@@ -9,7 +9,6 @@ const quads = [
   { key: 'oportunidades', label: 'Oportunidades', letter: 'O', tone: 'text-accent border-accent/40', origin: 'Externo · a favor' },
   { key: 'amenazas', label: 'Amenazas', letter: 'A', tone: 'text-warn border-warn/40', origin: 'Externo · en contra' },
 ] as const;
-const statusTone: Record<string, string> = { 'en curso': 'text-warn', planificado: 'text-muted', hecho: 'text-ok' };
 ---
 <Base title="Sobre mí" description={bio.short}>
   <div class="container-x py-16">
@@ -40,19 +39,12 @@ const statusTone: Record<string, string> = { 'en curso': 'text-warn', planificad
       </div>
     </section>
 
-    <section aria-labelledby="roadmap" class="mt-20">
-      <h2 id="roadmap" class="text-2xl font-bold">Hoja de ruta</h2>
-      <p class="mt-2 text-muted">Mi plan de dos años hacia la seguridad de bajo nivel, <a class="text-accent hover:underline" href="https://github.com/dnxploit/low-level-journey" target="_blank" rel="noopener">público en GitHub ↗</a>.</p>
-      <ol class="mt-6 border-l border-line">
-        {roadmap.map((r) => (
-          <li class="relative py-3 pl-6">
-            <span class:list={['absolute -left-[5px] top-[18px] h-2.5 w-2.5 rounded-full', r.status === 'en curso' ? 'bg-warn' : 'bg-line']}></span>
-            <span class="font-mono text-sm text-muted">{r.phase}</span>
-            <span class="ml-3 font-medium">{r.topic}</span>
-            <span class:list={['ml-3 font-mono text-xs', statusTone[r.status]]}>{r.status}</span>
-          </li>
-        ))}
-      </ol>
+    <section aria-labelledby="busco" class="mt-20">
+      <h2 id="busco" class="text-2xl font-bold">Qué busco</h2>
+      <ul class="mt-6 grid gap-4 sm:grid-cols-3">
+        {bio.looking.map((l) => <li class="card p-5 text-sm leading-relaxed">{l}</li>)}
+      </ul>
+      <a href="/contacto/" class="btn-primary mt-8">Hablemos</a>
     </section>
   </div>
 </Base>

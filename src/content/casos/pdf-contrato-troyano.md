@@ -1,7 +1,7 @@
 ---
 title: "Un 'contrato en PDF' que era un troyano bancario"
 date: 2026-07-16
-draft: false
+draft: true
 summary: "A mi madre le llegó un 'contrato'. Era un .apk. La frené a tiempo y lo desmonté: de un fichero falso hasta su servidor C2, atravesando tres capas de cifrado. Análisis estático."
 tags: ["android", "malware-analysis", "reverse-engineering", "banking-trojan", "dropper"]
 ---

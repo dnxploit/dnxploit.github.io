@@ -1,6 +1,6 @@
 # dnxploit.github.io
 
-Portfolio personal de Dani, construido con [Astro](https://astro.build) + Tailwind CSS y publicado en GitHub Pages.
+Portfolio personal de Daniel Pérez, construido con [Astro](https://astro.build) + Tailwind CSS y publicado en GitHub Pages.
 
 ## Secciones
 
@@ -28,7 +28,7 @@ Casi todo sale de **`src/data/profile.ts`**: datos personales, bio, DAFO, compet
 npm install
 npm run dev      # servidor local en http://localhost:4321
 npm run build    # genera dist/
-npm run cv:pdf   # regenera public/cv/CV-Dani-dnxploit.pdf (necesita Chrome)
+npm run cv:pdf   # regenera public/cv/CV-Daniel-Perez.pdf (necesita Chrome)
 ```
 
 ## Despliegue

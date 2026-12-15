@@ -10,9 +10,15 @@ const groups: { kind: ProjectKind; title: string }[] = [
   { kind: 'profesional', title: 'Experiencia profesional' },
 ];
 ---
-<Base title="Proyectos" description="Proyectos y experiencias de Dani: personales, académicas y profesionales.">
+<Base title="Proyectos" description="Proyectos y experiencias de Daniel Pérez: personales, académicas y profesionales.">
   <div class="container-x py-16">
     <SectionTitle kicker="Proyectos" title="Proyectos y experiencias" intro="Lo que he construido, analizado y aprendido, dentro y fuera del aula." />
+    {projects.length === 0 && (
+      <div class="card p-10 text-center">
+        <p class="font-mono text-sm text-accent">% No projects configured</p>
+        <p class="mt-2 text-muted">Estoy preparando esta sección. Muy pronto, mis proyectos destacados.</p>
+      </div>
+    )}
     {groups.map((g) => {
       const items = projects.filter((p) => p.kind === g.kind);
       return items.length > 0 && (

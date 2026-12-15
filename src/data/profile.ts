@@ -1,60 +1,65 @@
 // Fuente única de datos del portfolio. Edita aquí y se actualizan
 // la portada, "Sobre mí", el CV visual y el CV imprimible (PDF).
-// Las líneas marcadas con TODO son datos que solo tú puedes completar.
 
 export const profile = {
-  name: 'Dani', // TODO: nombre y apellidos completos
+  name: 'Daniel Pérez',
+  firstName: 'Daniel',
   handle: 'dnxploit',
-  role: 'Técnico en redes · CCNA · Seguridad de bajo nivel',
-  tagline: 'Entiendo las redes por fuera y los binarios por dentro.',
+  role: 'Técnico en Sistemas Microinformáticos y Redes · CCNA',
+  tagline: 'Del cable al servidor: redes y sistemas que funcionan.',
   location: 'Valencia, España',
-  photo: '', // TODO: ruta a tu foto en /public (p. ej. '/img/dani.jpg'). Vacío = se muestra el logo.
-  email: '', // TODO: email profesional (p. ej. nombre.apellido@...)
-  formspreeId: '', // TODO opcional: ID de https://formspree.io para activar el formulario
+  photo: '/img/daniel-perez.jpg',
+  email: 'danielmi.perez@gmail.com',
+  formspreeId: '', // Opcional: ID de https://formspree.io para activar el formulario
   linkedin: 'https://www.linkedin.com/in/danperfer/',
   github: 'https://github.com/dnxploit',
-  cvPdf: '/cv/CV-Dani-dnxploit.pdf',
+  cvPdf: '/cv/CV-Daniel-Perez.pdf',
 };
 
 export const bio = {
   short:
-    'Estudiante de 2º de SMR en el CIPFP Mislata con la CCNA 200-301 aprobada. Mi base son las redes; mi destino, la seguridad de bajo nivel: ingeniería inversa, internals de Windows y desarrollo de exploits.',
+    'Técnico en Sistemas Microinformáticos y Redes (2º curso, CIPFP Mislata) con la CCNA 200-301 aprobada. Al terminar el ciclo busco un empleo estable como técnico de sistemas y redes.',
   story: [
-    'Empecé desmontando videojuegos. Abría la memoria de un juego con Cheat Engine, seguía punteros con x64dbg y miraba binarios en IDA sin entender la mitad. Lo que me enganchó no era hacer trampas, era entender por qué funcionaba.',
-    'Esa curiosidad me llevó a estudiar Sistemas Microinformáticos y Redes. Ahí descubrí que una red se puede leer igual que un binario: capas, protocolos y decisiones que alguien tomó por una razón. En octubre de 2026 aprobé la CCNA 200-301.',
-    'Cuando a mi madre le llegó un "contrato en PDF" que en realidad era un .apk, juntar las dos cosas fue natural: lo frené a tiempo, lo analicé de forma estática y seguí el rastro, capa a capa de cifrado, hasta su servidor de control. Lo documenté todo en un análisis público.',
-    'Ahora sigo una hoja de ruta de dos años, pública en GitHub: C, ensamblador x86-64, sistemas operativos, reversing, explotación y kernel de Windows. Aprendo en público porque documentar me obliga a entender, y porque a alguien le puede servir.',
+    'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me llevó a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
+    'En el ciclo descubrí que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. Quise llevarlo más allá del temario y en octubre de 2026 aprobé la certificación CCNA 200-301 de Cisco.',
+    'Aprendo mejor cuando tengo que explicar lo que hago: monto laboratorios, tomo notas y documento cada configuración. Esa costumbre es la misma que necesita un técnico para que una infraestructura se pueda mantener.',
+    'Al terminar el ciclo quiero incorporarme como técnico de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
+  ],
+  looking: [
+    'Puesto estable como técnico de sistemas, redes o soporte IT.',
+    'Incorporación al terminar el ciclo de SMR.',
+    'Valencia y alrededores, o remoto.',
   ],
 };
 
 // DAFO personal (borrador: revísalo y ajústalo a tu criterio)
 export const dafo = {
   debilidades: [
-    'Aún sin experiencia laboral en el sector (prácticas FCT pendientes).',
-    'Programación en C y ensamblador todavía en fase de aprendizaje.',
-    'Portfolio público reciente, con pocos proyectos publicados.',
+    'Poca experiencia laboral todavía en un entorno real de empresa.',
+    'Portfolio público reciente.',
+    'Inglés de nivel intermedio, aún por certificar.',
   ],
   amenazas: [
-    'Mercado junior competitivo y con muchos perfiles similares.',
-    'Muchas ofertas de seguridad piden grado universitario o experiencia previa.',
+    'Mercado de perfiles junior competitivo.',
+    'Ofertas que piden experiencia previa incluso para puestos de entrada.',
     'Tecnologías que cambian rápido y exigen formación continua.',
   ],
   fortalezas: [
     'CCNA 200-301 aprobada siendo estudiante de grado medio.',
-    'Capacidad demostrada de análisis: análisis completo de un troyano bancario Android.',
-    'Aprendizaje autónomo y constante, documentado en público.',
     'Base sólida en redes, Linux y Windows.',
+    'Método para diagnosticar y documentar problemas.',
+    'Aprendizaje autónomo y constante.',
   ],
   oportunidades: [
-    'Alta demanda de perfiles de redes y ciberseguridad.',
-    'Continuidad formativa con ASIR y certificaciones (OSED a largo plazo).',
-    'Comunidad abierta: CTFs, crackmes y recursos como OpenSecurityTraining2.',
-    'El japonés como valor diferencial para empresas internacionales.',
+    'Demanda continua de técnicos de sistemas y redes en empresas de todos los tamaños.',
+    'Digitalización de las pymes, que necesitan quien les mantenga la red y los equipos.',
+    'Certificaciones de siguiente nivel (CCNP, Linux, cloud) para seguir creciendo.',
   ],
 };
 
 export type Level = 'sólido' | 'en desarrollo' | 'aprendiendo';
 
+// Revisa los niveles: están basados en el temario de SMR y la CCNA.
 export const skills: { group: string; items: { name: string; level: Level }[] }[] = [
   {
     group: 'Redes',
@@ -68,21 +73,23 @@ export const skills: { group: string; items: { name: string; level: Level }[] }[
   {
     group: 'Sistemas',
     items: [
-      { name: 'Linux (Ubuntu) y Bash', level: 'sólido' },
       { name: 'Windows cliente y servidor', level: 'sólido' },
+      { name: 'Linux (Ubuntu) y Bash', level: 'sólido' },
+      { name: 'Servicios de red (DNS, DHCP, web)', level: 'en desarrollo' },
       { name: 'Git y GitHub', level: 'en desarrollo' },
     ],
   },
   {
-    group: 'Seguridad y RE',
+    group: 'Soporte y seguridad',
     items: [
-      { name: 'Análisis estático de malware Android (jadx, apktool)', level: 'en desarrollo' },
-      { name: 'Debuggers y desensambladores (x64dbg, IDA)', level: 'en desarrollo' },
-      { name: 'Python para análisis y descifrado', level: 'en desarrollo' },
-      { name: 'C y ensamblador x86-64', level: 'aprendiendo' },
+      { name: 'Montaje y mantenimiento de equipos', level: 'sólido' },
+      { name: 'Diagnóstico y resolución de incidencias', level: 'sólido' },
+      { name: 'Copias de seguridad y seguridad básica', level: 'en desarrollo' },
     ],
   },
 ];
+
+export const tools = ['Cisco IOS', 'Packet Tracer', 'Wireshark', 'Windows Server', 'Linux', 'Bash', 'Git'];
 
 export const certifications = [
   { name: 'Cisco CCNA 200-301', date: 'Oct 2026', status: 'Aprobada' },
@@ -99,12 +106,12 @@ export const education = [
 
 export const languages = [
   { name: 'Español', level: 'Nativo' },
-  { name: 'Inglés', level: 'Lectura técnica' }, // TODO: nivel real (A2, B1, B2...)
-  { name: 'Japonés', level: 'Estudiando (Genki) · objetivo JLPT N2' },
+  { name: 'Inglés', level: 'Intermedio' },
 ];
 
 export type ProjectKind = 'personal' | 'académico' | 'profesional';
 
+// Solo se publican los proyectos que Daniel apruebe.
 export const projects: {
   title: string;
   kind: ProjectKind;
@@ -113,54 +120,4 @@ export const projects: {
   tags: string[];
   href?: string;
   featured?: boolean;
-}[] = [
-  {
-    title: 'Análisis de un troyano bancario Android',
-    kind: 'personal',
-    date: 'Jul 2026',
-    summary:
-      'Análisis estático completo de un dropper disfrazado de "contrato en PDF": tres capas de cifrado (LCG+XOR, XOR de clave repetida y AES/CBC con PBKDF2) hasta extraer la IP del servidor C2.',
-    tags: ['Android', 'Malware', 'jadx', 'Python'],
-    href: '/proyectos/pdf-contrato-troyano/',
-    featured: true,
-  },
-  {
-    title: 'low-level-journey',
-    kind: 'personal',
-    date: '2026 – hoy',
-    summary:
-      'Hoja de ruta pública de dos años hacia la seguridad de bajo nivel: C, ensamblador x86-64, internals de SO, reversing, pwn y kernel de Windows. Cada fase termina con código, notas o un writeup.',
-    tags: ['C', 'x86-64', 'Reversing', 'Roadmap'],
-    href: 'https://github.com/dnxploit/low-level-journey',
-    featured: true,
-  },
-  {
-    title: 'Certificación CCNA 200-301',
-    kind: 'académico',
-    date: 'Oct 2026',
-    summary:
-      'Preparación y aprobado de la certificación de Cisco durante el ciclo de SMR: direccionamiento, switching, routing, servicios IP, seguridad y automatización básica.',
-    tags: ['Cisco', 'Redes', 'Packet Tracer'],
-    featured: true,
-  },
-  {
-    title: 'AdvancedBlocker',
-    kind: 'personal',
-    date: 'Proyecto previo',
-    summary:
-      'Plugin en Java para servidores BungeeCord de Minecraft que bloquea comandos y el autocompletado, con alertas a administradores, permisos de bypass y comprobación de actualizaciones.',
-    tags: ['Java', 'Gradle', 'BungeeCord'],
-    href: 'https://github.com/dnxploit/AdvancedBlocker',
-  },
-  // TODO: añade proyectos del ciclo (montajes de red, prácticas de Packet Tracer, FCT...)
-];
-
-export const roadmap = [
-  { phase: '01', topic: 'C desde cero', status: 'en curso' },
-  { phase: '02', topic: 'Ensamblador x86-64 y debuggers', status: 'planificado' },
-  { phase: '03', topic: 'Sistemas operativos e internals x86-64', status: 'planificado' },
-  { phase: '04', topic: 'Ingeniería inversa', status: 'planificado' },
-  { phase: '05', topic: 'Explotación de binarios', status: 'planificado' },
-  { phase: '06', topic: 'Internals y kernel de Windows', status: 'planificado' },
-  { phase: '07', topic: 'Especialización (OSED)', status: 'planificado' },
-];
+}[] = [];

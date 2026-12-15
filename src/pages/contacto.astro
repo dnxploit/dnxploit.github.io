@@ -9,9 +9,9 @@ const channels = [
   { label: 'GitHub', value: profile.github.replace('https://', ''), href: profile.github },
 ].filter(Boolean) as { label: string; value: string; href: string }[];
 ---
-<Base title="Contacto" description="Contacta con Dani para prácticas, oportunidades o colaboraciones.">
+<Base title="Contacto" description="Contacta con Daniel Pérez, técnico de sistemas y redes.">
   <div class="container-x py-16">
-    <SectionTitle kicker="Contacto" title="Hablemos" intro="Para prácticas, ofertas, colaboraciones o simplemente comentar algún proyecto." />
+    <SectionTitle kicker="Contacto" title="Hablemos" intro="Para ofertas de empleo, entrevistas o cualquier consulta profesional." />
     <div class="grid gap-8 md:grid-cols-[1fr_1.3fr]">
       <ul class="space-y-3">
         {channels.map((c) => (
@@ -43,8 +43,8 @@ const channels = [
         </form>
       ) : (
         <div class="card p-6">
-          <p class="font-mono text-sm text-accent">Dani# show availability</p>
-          <p class="mt-3 leading-relaxed text-muted">Disponible para prácticas (FCT) y primeras oportunidades en redes, sistemas y ciberseguridad, en Valencia o en remoto. La vía más rápida para contactarme es LinkedIn.</p>
+          <p class="font-mono text-sm text-accent">{profile.firstName}# show availability</p>
+          <p class="mt-3 leading-relaxed text-muted">Disponible para un puesto estable como técnico de sistemas, redes o soporte IT al terminar el ciclo de SMR, en Valencia o en remoto. Respondo por email o LinkedIn.</p>
         </div>
       )}
     </div>

@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import SectionTitle from '../../components/SectionTitle.astro';
-import { profile, bio, skills, certifications, education, languages, projects } from '../../data/profile';
+import { profile, bio, skills, tools, certifications, education, languages, projects } from '../../data/profile';
 
 const levelDots: Record<string, number> = { 'sólido': 3, 'en desarrollo': 2, aprendiendo: 1 };
 const timeline = [
@@ -10,7 +10,7 @@ const timeline = [
   ...projects.filter((p) => p.featured && p.kind !== 'académico').map((p) => ({ when: p.date, what: p.title, where: p.tags.slice(0, 3).join(' · '), kind: 'Proyecto' })),
 ];
 ---
-<Base title="Currículum" description="CV de Dani en formato PDF y en infografía.">
+<Base title="Currículum" description="CV de Daniel Pérez en formato PDF y en infografía.">
   <div class="container-x py-16">
     <SectionTitle kicker="Currículum" title="Mi CV, en dos formatos" intro="La versión tradicional para descargar y una infografía para verlo de un vistazo." />
 
@@ -30,13 +30,16 @@ const timeline = [
       <div class="grid gap-4 lg:grid-cols-3">
         <div class="card p-6 lg:col-span-1">
           <p class="kicker">Perfil</p>
-          <p class="mt-3 text-2xl font-bold">{profile.name}</p>
+          <div class="mt-3 flex items-center gap-4">
+            <img src={profile.photo} alt={`Foto de ${profile.name}`} width="64" height="64" class="h-16 w-16 rounded-full border border-line object-cover" />
+            <p class="text-2xl font-bold leading-tight">{profile.name}</p>
+          </div>
           <p class="font-mono text-xs text-muted">{profile.role}</p>
           <p class="mt-4 text-sm leading-relaxed text-muted">{bio.short}</p>
           <div class="mt-6 grid grid-cols-3 gap-2 text-center">
             <div class="rounded-lg border border-line p-3"><p class="text-xl font-bold text-accent">CCNA</p><p class="text-[11px] text-muted">certificada</p></div>
-            <div class="rounded-lg border border-line p-3"><p class="text-2xl font-bold text-accent">3</p><p class="text-[11px] text-muted">capas de cifrado rotas</p></div>
-            <div class="rounded-lg border border-line p-3"><p class="text-2xl font-bold text-accent">7</p><p class="text-[11px] text-muted">fases de roadmap</p></div>
+            <div class="rounded-lg border border-line p-3"><p class="text-xl font-bold text-accent">SMR</p><p class="text-[11px] text-muted">2º curso</p></div>
+            <div class="rounded-lg border border-line p-3"><p class="text-xl font-bold text-accent">ES·EN</p><p class="text-[11px] text-muted">idiomas</p></div>
           </div>
         </div>
 
@@ -82,7 +85,7 @@ const timeline = [
           </ul>
           <p class="kicker mt-8">Herramientas</p>
           <ul class="mt-3 flex flex-wrap gap-1.5">
-            {['Cisco IOS', 'Packet Tracer', 'Wireshark', 'Linux', 'Bash', 'Git', 'jadx', 'apktool', 'x64dbg', 'IDA', 'Python', 'C'].map((t) => <li class="chip">{t}</li>)}
+            {tools.map((t) => <li class="chip">{t}</li>)}
           </ul>
         </div>
       </div>
