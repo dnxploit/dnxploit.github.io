@@ -19,9 +19,9 @@ export const bio = {
   short:
     'Técnico en Sistemas Microinformáticos y Redes con certificación Cisco CCNA y experiencia en soporte técnico y en la infraestructura de red de un hospital. Busco un empleo estable como técnico de sistemas y redes.',
   story: [
-    'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me llevó a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
-    'En el ciclo descubrí que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. Quise llevarlo más allá del temario y en octubre de 2026 aprobé la certificación CCNA 200-301 de Cisco.',
-    'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset trabajé junto al técnico de redes en el firewall, el NAS, los SAI y el control de acceso. Ahí aprendí a trabajar con protocolos en un entorno donde los fallos importan.',
+    'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me ha llevado a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
+    'En el ciclo he descubierto que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. He querido llevarlo más allá del temario y en octubre de 2026 he aprobado la certificación CCNA 200-301 de Cisco.',
+    'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset he trabajado junto al técnico de redes en el firewall, el NAS, los SAI y el control de acceso. Ahí he aprendido a trabajar con protocolos en un entorno donde los fallos importan.',
     'Ahora quiero incorporarme como técnico de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
   ],
   looking: [
@@ -145,7 +145,7 @@ export const projects: {
     kind: 'personal',
     date: '2026 – hoy',
     summary:
-      'Mi proyecto principal: una academia online en español para aprender redes desde cero. El curso gratuito "Redes desde cero" tiene 75 lecciones, alineadas con el temario del CCNA 200-301, y 28 laboratorios que se hacen en el navegador con una consola Cisco IOS simulada. También tiene examen final y certificado de finalización. La he diseñado, escrito y programado yo.',
+      'Mi proyecto principal: una academia online en español para aprender redes desde cero. El curso gratuito "Redes desde cero" tiene 75 lecciones, alineadas con el temario del CCNA 200-301, y 28 laboratorios que se hacen en el navegador con una consola Cisco IOS simulada. También tiene examen final y certificado de finalización. El proyecto y su enfoque son míos; la programación la he hecho con IA (Claude Code).',
     tags: ['Next.js', 'TypeScript', 'Supabase', 'Tailwind', 'Redes'],
     href: 'https://subnetacademy.com',
     featured: true,
