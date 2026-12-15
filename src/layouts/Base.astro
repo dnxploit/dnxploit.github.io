@@ -1,10 +1,10 @@
 ---
 import '../styles/global.css';
 import Logo from '../components/Logo.astro';
-import { profile } from '../data/profile';
+import { profile, bio } from '../data/profile';
 
 interface Props { title?: string; description?: string; bare?: boolean }
-const { title, description = profile.tagline, bare = false } = Astro.props;
+const { title, description = bio.short, bare = false } = Astro.props;
 const fullTitle = title ? `${title} · ${profile.handle}` : `${profile.name} · ${profile.handle}`;
 const path = Astro.url.pathname;
 const nav = [

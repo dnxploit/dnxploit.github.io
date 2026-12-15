@@ -6,7 +6,6 @@ export const profile = {
   firstName: 'Daniel',
   handle: 'dnxploit',
   role: 'Técnico en Sistemas Microinformáticos y Redes · CCNA',
-  tagline: 'Del cable al servidor: redes y sistemas que funcionan.',
   location: 'Paterna, Valencia',
   photo: '/img/daniel-perez.jpg',
   email: 'danielmi.perez@gmail.com',
