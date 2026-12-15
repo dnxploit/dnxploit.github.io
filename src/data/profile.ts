@@ -7,7 +7,7 @@ export const profile = {
   handle: 'dnxploit',
   role: 'Técnico en Sistemas Microinformáticos y Redes · CCNA',
   tagline: 'Del cable al servidor: redes y sistemas que funcionan.',
-  location: 'Valencia, España',
+  location: 'Paterna, Valencia',
   photo: '/img/daniel-perez.jpg',
   email: 'danielmi.perez@gmail.com',
   formspreeId: '', // Opcional: ID de https://formspree.io para activar el formulario
@@ -18,11 +18,11 @@ export const profile = {
 
 export const bio = {
   short:
-    'Técnico en Sistemas Microinformáticos y Redes (2º curso, CIPFP Mislata) con la CCNA 200-301 aprobada. Al terminar el ciclo busco un empleo estable como técnico de sistemas y redes.',
+    'Técnico en Sistemas Microinformáticos y Redes (2º curso, CIPFP Mislata) con la CCNA 200-301 aprobada y experiencia en soporte técnico y atención al cliente. Al terminar el ciclo busco un empleo estable como técnico de sistemas y redes.',
   story: [
     'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me llevó a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
     'En el ciclo descubrí que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. Quise llevarlo más allá del temario y en octubre de 2026 aprobé la certificación CCNA 200-301 de Cisco.',
-    'Aprendo mejor cuando tengo que explicar lo que hago: monto laboratorios, tomo notas y documento cada configuración. Esa costumbre es la misma que necesita un técnico para que una infraestructura se pueda mantener.',
+    'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset trabajé junto al técnico de redes en el firewall, el NAS, los SAI y el control de acceso. Ahí aprendí a trabajar con protocolos en un entorno donde los fallos importan.',
     'Al terminar el ciclo quiero incorporarme como técnico de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
   ],
   looking: [
@@ -35,9 +35,9 @@ export const bio = {
 // DAFO personal (borrador: revísalo y ajústalo a tu criterio)
 export const dafo = {
   debilidades: [
-    'Poca experiencia laboral todavía en un entorno real de empresa.',
+    'Experiencia en IT todavía corta (prácticas y soporte).',
     'Portfolio público reciente.',
-    'Inglés de nivel intermedio, aún por certificar.',
+    'Inglés B1, aún sin certificar.',
   ],
   amenazas: [
     'Mercado de perfiles junior competitivo.',
@@ -46,9 +46,9 @@ export const dafo = {
   ],
   fortalezas: [
     'CCNA 200-301 aprobada siendo estudiante de grado medio.',
-    'Base sólida en redes, Linux y Windows.',
-    'Método para diagnosticar y documentar problemas.',
-    'Aprendizaje autónomo y constante.',
+    'Experiencia real en soporte técnico y atención al cliente.',
+    'Prácticas en la infraestructura de red de un hospital.',
+    'Organización, seguimiento de procedimientos y aprendizaje rápido.',
   ],
   oportunidades: [
     'Demanda continua de técnicos de sistemas y redes en empresas de todos los tamaños.',
@@ -73,23 +73,22 @@ export const skills: { group: string; items: { name: string; level: Level }[] }[
   {
     group: 'Sistemas',
     items: [
-      { name: 'Windows cliente y servidor', level: 'sólido' },
-      { name: 'Linux (Ubuntu) y Bash', level: 'sólido' },
-      { name: 'Servicios de red (DNS, DHCP, web)', level: 'en desarrollo' },
-      { name: 'Git y GitHub', level: 'en desarrollo' },
+      { name: 'Windows Server y Active Directory (GPO, dominios)', level: 'sólido' },
+      { name: 'Instalación y configuración de Windows y Linux', level: 'sólido' },
+      { name: 'Git para control de versiones', level: 'en desarrollo' },
     ],
   },
   {
-    group: 'Soporte y seguridad',
+    group: 'Soporte',
     items: [
-      { name: 'Montaje y mantenimiento de equipos', level: 'sólido' },
-      { name: 'Diagnóstico y resolución de incidencias', level: 'sólido' },
-      { name: 'Copias de seguridad y seguridad básica', level: 'en desarrollo' },
+      { name: 'Montaje, mantenimiento y reparación de equipos', level: 'sólido' },
+      { name: 'Resolución de incidencias y atención al usuario', level: 'sólido' },
+      { name: 'Ofimática (Word, Excel, PowerPoint)', level: 'sólido' },
     ],
   },
 ];
 
-export const tools = ['Cisco IOS', 'Packet Tracer', 'Wireshark', 'Windows Server', 'Linux', 'Bash', 'Git'];
+export const tools = ['Cisco IOS', 'Windows Server', 'Active Directory', 'Linux', 'Git', 'Microsoft Office'];
 
 export const certifications = [
   { name: 'Cisco CCNA 200-301', date: 'Oct 2026', status: 'Aprobada' },
@@ -99,14 +98,35 @@ export const education = [
   {
     title: 'CFGM Sistemas Microinformáticos y Redes (SMR)',
     place: 'CIPFP Mislata, Valencia',
-    period: '2025 – 2027', // TODO: confirma fechas
+    period: '2025 – 2027',
     detail: 'Actualmente en 2º curso.',
+  },
+  {
+    title: 'FP Básica en Informática de Oficina',
+    place: 'IES Juan de Garay, Valencia',
+    period: '2023 – 2025',
+    detail: 'Nota media: 9,20.',
+  },
+];
+
+export const experience = [
+  {
+    title: 'Prácticas formativas · Departamento de informática',
+    place: 'Hospital Universitario Doctor Peset, Valencia',
+    period: 'May – jun 2026',
+    detail: 'Junto al técnico de redes en la infraestructura del hospital: firewall, NAS, SAI y control de acceso físico.',
+  },
+  {
+    title: 'Técnico de soporte y atención al cliente',
+    place: 'Gaming House Valencia S.L.',
+    period: 'Mar – nov 2025',
+    detail: 'Montaje y puesta a punto de los PCs, resolución de incidencias y atención al cliente.',
   },
 ];
 
 export const languages = [
   { name: 'Español', level: 'Nativo' },
-  { name: 'Inglés', level: 'Intermedio' },
+  { name: 'Inglés', level: 'B1 (sin certificar)' },
 ];
 
 export type ProjectKind = 'personal' | 'académico' | 'profesional';
