@@ -4,10 +4,6 @@ date: 2026-07-16
 draft: false
 summary: "A mi madre le llegó un 'contrato'. Era un .apk. La frené a tiempo y lo desmonté: de un fichero falso hasta su servidor C2, atravesando tres capas de cifrado. Análisis estático."
 tags: ["android", "malware-analysis", "reverse-engineering", "banking-trojan", "dropper"]
-cover:
-  alt: "Análisis de malware Android"
-ShowToc: true
-TocOpen: false
 ---
 
 ## TL;DR

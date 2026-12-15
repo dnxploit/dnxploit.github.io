@@ -1,0 +1,9 @@
+---
+interface Props { size?: number; class?: string }
+const { size = 40, class: cls = '' } = Astro.props;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="Logo dnxploit">
+  <rect width="64" height="64" rx="14" fill="#121821" stroke="#1f2a37" stroke-width="2" />
+  <path d="M16 22l10 10-10 10" fill="none" stroke="#1ba0d7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 44h16" stroke="#e6edf3" stroke-width="5" stroke-linecap="round" />
+</svg>

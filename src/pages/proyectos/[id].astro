@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const casos = await getCollection('casos', ({ data }) => !data.draft);
+  return casos.map((c) => ({ params: { id: c.id }, props: { caso: c } }));
+}
+const { caso } = Astro.props;
+const { Content } = await render(caso);
+---
+<Base title={caso.data.title} description={caso.data.summary}>
+  <article class="container-x py-16">
+    <a href="/proyectos/" class="font-mono text-sm text-muted hover:text-accent">← Proyectos</a>
+    <p class="kicker mt-8">Caso de estudio · {caso.data.date.toLocaleDateString('es-ES', { month: 'long', year: 'numeric' })}</p>
+    <h1 class="mt-3 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl">{caso.data.title}</h1>
+    <p class="mt-4 max-w-2xl text-lg text-muted">{caso.data.summary}</p>
+    <ul class="mt-5 flex flex-wrap gap-1.5">{caso.data.tags.map((t) => <li class="chip">{t}</li>)}</ul>
+    <div class="prose prose-invert mt-12 max-w-3xl prose-headings:scroll-mt-24 prose-a:text-accent prose-code:before:content-none prose-code:after:content-none">
+      <Content />
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,23 @@
+---
+import type { projects } from '../data/profile';
+type P = (typeof projects)[number];
+interface Props { p: P }
+const { p } = Astro.props;
+const external = p.href?.startsWith('http');
+---
+<article class="card group flex flex-col p-5 transition hover:border-accent/60">
+  <div class="flex items-center justify-between font-mono text-xs text-muted">
+    <span class="uppercase tracking-wider text-accent">{p.kind}</span>
+    <span>{p.date}</span>
+  </div>
+  <h3 class="mt-3 text-lg font-semibold">
+    {p.href ? (
+      <a href={p.href} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined} class="after:absolute after:inset-0 group-hover:text-accent">
+        {p.title}{external && <span aria-hidden="true"> ↗</span>}
+      </a>
+    ) : p.title}
+  </h3>
+  <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">{p.summary}</p>
+  <ul class="mt-4 flex flex-wrap gap-1.5">{p.tags.map((t) => <li class="chip">{t}</li>)}</ul>
+</article>
+<style>article { position: relative; }</style>

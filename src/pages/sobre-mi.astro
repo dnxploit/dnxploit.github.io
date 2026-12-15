@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+import { bio, dafo, roadmap } from '../data/profile';
+
+const quads = [
+  { key: 'fortalezas', label: 'Fortalezas', letter: 'F', tone: 'text-ok border-ok/40', origin: 'Interno · a favor' },
+  { key: 'debilidades', label: 'Debilidades', letter: 'D', tone: 'text-bad border-bad/40', origin: 'Interno · en contra' },
+  { key: 'oportunidades', label: 'Oportunidades', letter: 'O', tone: 'text-accent border-accent/40', origin: 'Externo · a favor' },
+  { key: 'amenazas', label: 'Amenazas', letter: 'A', tone: 'text-warn border-warn/40', origin: 'Externo · en contra' },
+] as const;
+const statusTone: Record<string, string> = { 'en curso': 'text-warn', planificado: 'text-muted', hecho: 'text-ok' };
+---
+<Base title="Sobre mí" description={bio.short}>
+  <div class="container-x py-16">
+    <SectionTitle kicker="Presentación" title="Sobre mí" intro={bio.short} />
+
+    <section aria-labelledby="historia" class="grid gap-10 md:grid-cols-[200px_1fr]">
+      <h2 id="historia" class="font-mono text-sm text-accent">// mi historia</h2>
+      <div class="space-y-5 text-lg leading-relaxed">
+        {bio.story.map((p) => <p>{p}</p>)}
+      </div>
+    </section>
+
+    <section aria-labelledby="dafo" class="mt-20">
+      <h2 id="dafo" class="text-2xl font-bold">Análisis DAFO personal</h2>
+      <p class="mt-2 text-muted">Dónde estoy hoy, con honestidad, y hacia dónde puedo ir.</p>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2">
+        {quads.map((q) => (
+          <div class:list={['card border-t-4 p-6', q.tone]}>
+            <div class="flex items-baseline justify-between">
+              <h3 class="text-lg font-semibold"><span class="font-mono text-2xl">{q.letter}</span> · {q.label}</h3>
+              <span class="font-mono text-[11px] text-muted">{q.origin}</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-ink">
+              {dafo[q.key].map((i) => <li class="flex gap-2"><span aria-hidden="true">›</span><span>{i}</span></li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="roadmap" class="mt-20">
+      <h2 id="roadmap" class="text-2xl font-bold">Hoja de ruta</h2>
+      <p class="mt-2 text-muted">Mi plan de dos años hacia la seguridad de bajo nivel, <a class="text-accent hover:underline" href="https://github.com/dnxploit/low-level-journey" target="_blank" rel="noopener">público en GitHub ↗</a>.</p>
+      <ol class="mt-6 border-l border-line">
+        {roadmap.map((r) => (
+          <li class="relative py-3 pl-6">
+            <span class:list={['absolute -left-[5px] top-[18px] h-2.5 w-2.5 rounded-full', r.status === 'en curso' ? 'bg-warn' : 'bg-line']}></span>
+            <span class="font-mono text-sm text-muted">{r.phase}</span>
+            <span class="ml-3 font-medium">{r.topic}</span>
+            <span class:list={['ml-3 font-mono text-xs', statusTone[r.status]]}>{r.status}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  </div>
+</Base>

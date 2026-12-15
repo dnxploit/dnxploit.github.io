@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import { projects, type ProjectKind } from '../../data/profile';
+
+const groups: { kind: ProjectKind; title: string }[] = [
+  { kind: 'personal', title: 'Proyectos personales' },
+  { kind: 'académico', title: 'Experiencia académica' },
+  { kind: 'profesional', title: 'Experiencia profesional' },
+];
+---
+<Base title="Proyectos" description="Proyectos y experiencias de Dani: personales, académicas y profesionales.">
+  <div class="container-x py-16">
+    <SectionTitle kicker="Proyectos" title="Proyectos y experiencias" intro="Lo que he construido, analizado y aprendido, dentro y fuera del aula." />
+    {groups.map((g) => {
+      const items = projects.filter((p) => p.kind === g.kind);
+      return items.length > 0 && (
+        <section class="mb-14">
+          <h2 class="mb-5 text-xl font-semibold">{g.title}</h2>
+          <div class="grid gap-4 md:grid-cols-2">{items.map((p) => <ProjectCard p={p} />)}</div>
+        </section>
+      );
+    })}
+  </div>
+</Base>

@@ -1,0 +1,71 @@
+---
+import '../styles/global.css';
+import Logo from '../components/Logo.astro';
+import { profile } from '../data/profile';
+
+interface Props { title?: string; description?: string; bare?: boolean }
+const { title, description = profile.tagline, bare = false } = Astro.props;
+const fullTitle = title ? `${title} · ${profile.handle}` : `${profile.name} · ${profile.handle}`;
+const path = Astro.url.pathname;
+const nav = [
+  { href: '/sobre-mi/', label: 'Sobre mí' },
+  { href: '/cv/', label: 'CV' },
+  { href: '/proyectos/', label: 'Proyectos' },
+  { href: '/contacto/', label: 'Contacto' },
+];
+const canonical = new URL(path, Astro.site);
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0b0f14" />
+  </head>
+  <body class="min-h-screen flex flex-col">
+    {!bare && (
+      <header class="sticky top-0 z-20 border-b border-line bg-bg/85 backdrop-blur">
+        <div class="container-x flex h-16 items-center justify-between gap-4">
+          <a href="/" class="flex items-center gap-2.5 font-mono text-sm font-semibold">
+            <Logo size={30} /> <span>{profile.handle}</span>
+          </a>
+          <nav aria-label="Principal">
+            <ul class="flex flex-wrap justify-end gap-x-4 gap-y-1 text-sm">
+              {nav.map((n) => (
+                <li>
+                  <a
+                    href={n.href}
+                    class:list={['transition hover:text-accent', path.startsWith(n.href) ? 'text-accent' : 'text-muted']}
+                    aria-current={path.startsWith(n.href) ? 'page' : undefined}
+                  >{n.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </header>
+    )}
+    <main class="flex-1"><slot /></main>
+    {!bare && (
+      <footer class="border-t border-line py-8 text-sm text-muted">
+        <div class="container-x flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p class="font-mono">© {new Date().getFullYear()} {profile.name} · {profile.location}</p>
+          <p class="flex gap-4">
+            <a class="hover:text-accent" href={profile.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
+            <a class="hover:text-accent" href={profile.github} rel="me noopener" target="_blank">GitHub</a>
+            <a class="hover:text-accent" href="/contacto/">Contacto</a>
+          </p>
+        </div>
+      </footer>
+    )}
+  </body>
+</html>
