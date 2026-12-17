@@ -22,21 +22,20 @@ export const bio = {
     'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me ha llevado a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
     'En el ciclo he descubierto que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. He querido llevarlo más allá del temario y en octubre de 2026 he aprobado la certificación CCNA 200-301 de Cisco.',
     'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset he trabajado junto al técnico de redes en el firewall, el NAS, los SAI y el control de acceso. Ahí he aprendido a trabajar con protocolos en un entorno donde los fallos importan.',
-    'Ahora quiero incorporarme como técnico de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
+    'Ahora quiero incorporarme como administrador de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
   ],
   looking: [
-    'Puesto estable como técnico de sistemas, redes o soporte IT.',
+    'Puesto estable como administrador de sistemas, redes o soporte IT.',
     'Equipo donde crecer a largo plazo y seguir formándome.',
     'Valencia y alrededores, o remoto.',
   ],
 };
 
-// DAFO personal (borrador: revísalo y ajústalo a tu criterio)
 export const dafo = {
   debilidades: [
     'Experiencia en IT todavía corta (prácticas y soporte).',
     'Portfolio público reciente.',
-    'Inglés B1, aún sin certificar.',
+    'Inglés aún sin certificar.',
   ],
   amenazas: [
     'Mercado de perfiles junior competitivo.',
@@ -58,7 +57,6 @@ export const dafo = {
 
 export type Level = 'sólido' | 'en desarrollo' | 'aprendiendo';
 
-// Revisa los niveles: están basados en el temario de SMR y la CCNA.
 export const skills: { group: string; items: { name: string; level: Level }[] }[] = [
   {
     group: 'Redes',
