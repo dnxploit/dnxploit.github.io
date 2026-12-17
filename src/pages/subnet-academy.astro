@@ -1,0 +1,126 @@
+---
+import Base from '../layouts/Base.astro';
+
+const stats = [
+  { n: '75', l: 'lecciones en el curso gratuito' },
+  { n: '28', l: 'laboratorios en el navegador' },
+  { n: '13', l: 'módulos, de cero al capstone' },
+  { n: '+120', l: 'estudiantes registrados (dic. 2026)' },
+];
+
+const features = [
+  {
+    t: 'Lecciones para entender, no para memorizar',
+    d: 'Cada lección parte del problema que resuelve el concepto y sigue la misma estructura: concepto, problema real, analogía, ejemplo técnico, errores comunes y quiz. Los quizzes explican por qué falla cada respuesta.',
+  },
+  {
+    t: 'Laboratorios en el navegador',
+    d: 'Una consola de Cisco IOS simulada, sin instalar nada y sin cuenta. El alumno configura y repara redes reales en miniatura: VLAN, OSPF, ACL, NAT, EtherChannel, HSRP, IPv6, seguridad de capa 2 y WiFi con controladora. Se corrige el resultado, no los comandos.',
+  },
+  {
+    t: 'Examen final y certificado verificable',
+    d: 'Un examen práctico de 70 preguntas y 3 laboratorios en 120 minutos. Al aprobarlo y completar el temario, el alumno emite un certificado de finalización que cualquiera puede comprobar en la web.',
+  },
+  {
+    t: 'Herramientas y glosario',
+    d: 'Entrenador de subnetting con ejercicios ilimitados y corrección paso a paso, calculadora de subredes, conversor binario, chuletas y un glosario de 154 términos enlazados a su lección.',
+  },
+];
+
+const stack = ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Vercel', 'Pyodide', 'Remotion', 'GitHub Actions'];
+
+const roles = [
+  'La idea, el enfoque pedagógico y la ruta de aprendizaje.',
+  'El temario y el contenido de las lecciones, quizzes y laboratorios, revisados contra el blueprint oficial del CCNA 200-301 v2.0.',
+  'Las decisiones de producto: qué es gratis, qué se cobra, cómo se protegen los datos de los alumnos y qué nunca se promete.',
+  'La organización del trabajo con IA: sesiones separadas por áreas (desarrollo, contenido y difusión) y revisores automáticos de exactitud técnica, pedagogía y seguridad.',
+];
+---
+<Base title="Subnet Academy" description="Subnet Academy: academia online gratuita para aprender redes en español, con laboratorios en el navegador.">
+  <article>
+    <header class="container-x pt-16 pb-12">
+      <p class="kicker">Proyecto principal</p>
+      <h1 class="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">Subnet Academy</h1>
+      <p class="mt-5 max-w-2xl text-lg leading-relaxed text-muted">
+        Una academia online en español para aprender redes desde los cimientos. El curso de fundamentos, "Redes desde cero", es gratuito y completo, se puede seguir sin crear cuenta y tiene su temario alineado con el examen CCNA 200-301 de Cisco.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn-primary" href="https://subnetacademy.com" target="_blank" rel="noopener">Visitar subnetacademy.com ↗</a>
+        <a class="btn-ghost" href="https://subnetacademy.com/cursos/ccna-v2-0/aprender/0-arranque/0-2-lab-tu-primera-red" target="_blank" rel="noopener">Probar un laboratorio ↗</a>
+      </div>
+    </header>
+
+    <section class="container-x pb-14">
+      <img src="/img/subnet-academy/portada.jpg" alt="Portada de subnetacademy.com" width="1374" height="700" class="w-full rounded-xl border border-line" loading="eager" />
+      <dl class="mt-6 grid grid-cols-2 gap-4 md:grid-cols-4">
+        {stats.map((s) => (
+          <div class="card flex flex-col p-5">
+            <dt class="text-sm text-muted">{s.l}</dt>
+            <dd class="order-first text-3xl font-bold text-accent">{s.n}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section class="container-x grid gap-10 pb-16 md:grid-cols-[200px_1fr]">
+      <h2 class="font-mono text-sm text-accent">// por qué</h2>
+      <div class="max-w-3xl space-y-4 text-lg leading-relaxed">
+        <p>Cuando he preparado la CCNA me he encontrado con recursos sueltos, en inglés o pensados para aprobar de memoria. He querido hacer lo que me habría gustado tener: una ruta ordenada, en español, que explique por qué funcionan las cosas y que deje practicar desde el primer día sin instalar nada.</p>
+        <p>He diseñado el proyecto y el contenido, y lo he desarrollado con ayuda de IA.</p>
+      </div>
+    </section>
+
+    <section class="container-x pb-16">
+      <h2 class="text-2xl font-bold">Qué ofrece</h2>
+      <div class="mt-6 grid gap-4 md:grid-cols-2">
+        {features.map((f) => (
+          <div class="card p-6">
+            <h3 class="font-semibold">{f.t}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted">{f.d}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="container-x pb-16">
+      <h2 class="text-2xl font-bold">Un laboratorio por dentro</h2>
+      <p class="mt-2 max-w-2xl text-muted">Cada laboratorio trae su topología, sus tareas, una consola por equipo y una comprobación automática que mira cómo queda la red.</p>
+      <img src="/img/subnet-academy/laboratorio.jpg" alt="Consola de un switch y lista de comprobaciones en un laboratorio de Subnet Academy" width="780" height="705" class="mt-6 w-full max-w-3xl rounded-xl border border-line" loading="lazy" />
+    </section>
+
+    <section class="container-x grid gap-4 pb-16 md:grid-cols-2">
+      <div class="card p-6">
+        <p class="kicker">Mi papel</p>
+        <ul class="mt-4 space-y-3 text-sm leading-relaxed">
+          {roles.map((r) => <li class="flex gap-2"><span class="text-accent" aria-hidden="true">›</span><span>{r}</span></li>)}
+        </ul>
+      </div>
+      <div class="card p-6">
+        <p class="kicker">Cómo está hecho</p>
+        <ul class="mt-4 flex flex-wrap gap-1.5">{stack.map((s) => <li class="chip">{s}</li>)}</ul>
+        <p class="mt-4 text-sm leading-relaxed text-muted">Cuentas con Supabase para guardar el progreso entre dispositivos, simulador de IOS propio y determinista, Python ejecutándose en el navegador para el curso de automatización, comprobaciones automáticas de contenido y laboratorios en cada cambio, y cabeceras de seguridad con CSP.</p>
+      </div>
+    </section>
+
+    <section class="container-x pb-16">
+      <h2 class="text-2xl font-bold">Lo siguiente</h2>
+      <div class="card mt-6 p-6">
+        <p class="font-mono text-xs uppercase tracking-widest text-warn">Próximamente</p>
+        <h3 class="mt-2 text-lg font-semibold">Automatización de redes con Python, Ansible y APIs</h3>
+        <p class="mt-2 max-w-3xl text-sm leading-relaxed text-muted">El segundo curso de la academia, ya escrito: 66 lecciones para configurar y comprobar redes con código. La primera parte se hace en el navegador, con Python contra la red simulada (Netmiko, RESTCONF y NETCONF). La segunda, en el equipo del alumno, con routers Nokia SR Linux en Containerlab, Ansible, NetBox y un pipeline en Git. Una parte se puede probar gratis.</p>
+      </div>
+    </section>
+
+    <section class="container-x pb-24">
+      <div class="card flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-muted">Comunidad abierta en Discord y vídeos cortos en YouTube.</p>
+        <div class="flex flex-wrap gap-3">
+          <a class="btn-ghost" href="https://discord.gg/Cfess7Arbh" target="_blank" rel="noopener">Discord ↗</a>
+          <a class="btn-ghost" href="https://www.youtube.com/@SubnetAcademy" target="_blank" rel="noopener">YouTube ↗</a>
+          <a class="btn-primary" href="/contacto/">Contactar</a>
+        </div>
+      </div>
+      <p class="mt-6 text-xs text-muted">CCNA y Cisco son marcas registradas de Cisco Systems, Inc. Subnet Academy no está afiliada a Cisco.</p>
+    </section>
+  </article>
+</Base>
