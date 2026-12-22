@@ -1,12 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import SectionTitle from '../../components/SectionTitle.astro';
-import { profile, bio, skills, tools, certifications, education, experience, languages, projects } from '../../data/profile';
+import { profile, bio, skills, tools, certifications, education, experience, activities, languages, projects } from '../../data/profile';
 
 const levelDots: Record<string, number> = { 'sólido': 3, 'en desarrollo': 2, aprendiendo: 1 };
 const timeline = [
   ...experience.map((e) => ({ when: e.period, what: e.title, where: e.place, kind: 'Experiencia' })),
   ...education.map((e) => ({ when: e.period, what: e.title, where: e.place, kind: 'Formación' })),
+  ...activities.map((a) => ({ when: a.period, what: a.title, where: a.detail, kind: a.kind })),
   ...certifications.map((c) => ({ when: c.date, what: c.name, where: c.status, kind: 'Certificación' })),
   ...projects.filter((p) => p.featured && p.kind !== 'académico').map((p) => ({ when: p.date, what: p.title, where: p.tags.slice(0, 3).join(' · '), kind: 'Proyecto' })),
 ];
