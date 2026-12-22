@@ -121,18 +121,18 @@ export const experience = [
   },
 ];
 
-// Eventos y voluntariado. TODO: añadir fechas, lugar y detalle cuando Daniel los confirme.
+// Eventos y voluntariado (solo mes y año, a petición de Daniel).
 export const activities = [
   {
     title: 'Final nacional de AWS GameDay 2026',
     kind: 'Competición',
-    period: '2026',
+    period: 'Dic 2026',
     detail: 'Participación en la final nacional.',
   },
   {
     title: 'NASA Space Apps Challenge 2026',
     kind: 'Voluntariado',
-    period: '2026',
+    period: 'Nov 2026',
     detail: 'Voluntario en el hackathon.',
   },
 ];
