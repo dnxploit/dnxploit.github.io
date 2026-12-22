@@ -5,7 +5,7 @@ export const profile = {
   name: 'Daniel Pérez',
   firstName: 'Daniel',
   handle: 'dnxploit',
-  role: 'Técnico en Sistemas Microinformáticos y Redes · CCNA',
+  role: 'Técnico de sistemas y redes · CCNA',
   location: 'Paterna, Valencia',
   photo: '/img/daniel-perez.jpg',
   email: 'danielmi.perez@gmail.com',
@@ -17,17 +17,17 @@ export const profile = {
 
 export const bio = {
   short:
-    'Técnico en Sistemas Microinformáticos y Redes con certificación Cisco CCNA y experiencia en soporte técnico y en la infraestructura de red de un hospital. Busco un empleo estable como técnico de sistemas y redes.',
+    'Técnico de sistemas y redes con certificación Cisco CCNA, centrado en redes y formándome en la nube con AWS. Tengo experiencia en soporte técnico y prácticas en el departamento de informática de un hospital. Busco un empleo estable como técnico de redes y sistemas.',
   story: [
     'Siempre he querido entender cómo funcionan las cosas por dentro: por qué un equipo no arranca, por qué una red va lenta, qué pasa entre que pulsas una tecla y aparece una web. Esa curiosidad me ha llevado a estudiar Sistemas Microinformáticos y Redes en el CIPFP Mislata.',
     'En el ciclo he descubierto que lo que más me gusta son las redes. Una red se entiende por capas, y cada problema tiene una causa que se puede encontrar con método. He querido llevarlo más allá del temario y en octubre de 2026 he aprobado la certificación CCNA 200-301 de Cisco.',
-    'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset he trabajado junto al técnico de redes en el firewall, el NAS, los SAI y el control de acceso. Ahí he aprendido a trabajar con protocolos en un entorno donde los fallos importan.',
+    'He trabajado montando y manteniendo equipos y atendiendo incidencias de clientes en Gaming House Valencia, y en mis prácticas en el Hospital Universitario Doctor Peset he conocido de cerca, junto al técnico de redes, la infraestructura del hospital: firewall, NAS, SAI y control de acceso. Ahí he montado un servidor Git con Gitea y he aprendido a trabajar con protocolos en un entorno donde los fallos importan.',
     'Ahora quiero incorporarme como administrador de sistemas y redes en una empresa donde crecer a largo plazo: mantener la infraestructura funcionando, resolver incidencias con criterio y seguir formándome.',
   ],
   looking: [
     'Puesto estable como administrador de sistemas, redes o soporte IT.',
     'Equipo donde crecer a largo plazo y seguir formándome.',
-    'Valencia y alrededores, o remoto.',
+    'Valencia y alrededores, o remoto. Disponibilidad para turnos y viajes.',
   ],
 };
 
@@ -65,6 +65,7 @@ export const skills: { group: string; items: { name: string; level: Level }[] }[
       { name: 'VLAN, STP, EtherChannel', level: 'sólido' },
       { name: 'OSPF, ACL, NAT, DHCP', level: 'sólido' },
       { name: 'Subnetting IPv4 / IPv6', level: 'sólido' },
+      { name: 'Laboratorios en Packet Tracer', level: 'sólido' },
     ],
   },
   {
@@ -73,6 +74,7 @@ export const skills: { group: string; items: { name: string; level: Level }[] }[
       { name: 'Windows Server y Active Directory (GPO, dominios)', level: 'sólido' },
       { name: 'Instalación y configuración de Windows y Linux', level: 'sólido' },
       { name: 'Git para control de versiones', level: 'en desarrollo' },
+      { name: 'Nube: fundamentos de AWS', level: 'aprendiendo' },
     ],
   },
   {
@@ -85,10 +87,11 @@ export const skills: { group: string; items: { name: string; level: Level }[] }[
   },
 ];
 
-export const tools = ['Cisco IOS', 'Windows Server', 'Active Directory', 'Linux', 'Git', 'Microsoft Office'];
+export const tools = ['Cisco IOS', 'Packet Tracer', 'Windows Server', 'Active Directory', 'Linux', 'Git', 'AWS', 'Microsoft Office'];
 
 export const certifications = [
   { name: 'Cisco CCNA 200-301', date: 'Oct 2026', status: 'Aprobada' },
+  { name: 'AWS Cloud Practitioner Essentials', date: 'En curso', status: 'Curso de Amazon Web Services' },
 ];
 
 export const education = [
@@ -111,13 +114,13 @@ export const experience = [
     title: 'Prácticas formativas · Departamento de informática',
     place: 'Hospital Universitario Doctor Peset, Valencia',
     period: 'May – jun 2026',
-    detail: 'Junto al técnico de redes en la infraestructura del hospital: firewall, NAS, SAI y control de acceso físico.',
+    detail: 'Junto al técnico de redes, conociendo la infraestructura del hospital (firewall, NAS, SAI y control de acceso). Montaje de un servidor Git con Gitea.',
   },
   {
     title: 'Técnico de soporte y atención al cliente',
     place: 'Gaming House Valencia S.L.',
     period: 'Mar – nov 2025',
-    detail: 'Montaje y puesta a punto de los PCs, resolución de incidencias y atención al cliente.',
+    detail: 'Montaje y puesta a punto de los más de 30 PCs del local, reparación de equipos, resolución de incidencias y atención al cliente.',
   },
 ];
 
